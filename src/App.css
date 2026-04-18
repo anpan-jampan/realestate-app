@@ -197,6 +197,166 @@ body {
   gap: 24px;
 }
 
+/* ===== ページヘッダー（タイトル＋新規登録ボタン） ===== */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.page-header .page-title {
+  margin-bottom: 0;
+}
+
+/* 新規登録ボタン */
+.btn-add {
+  padding: 10px 20px;
+  background: #2c5282;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-add:hover {
+  background: #2a4a7f;
+}
+
+/* 物件カードの編集・削除ボタン */
+.card-actions {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.btn-edit {
+  flex: 1;
+  padding: 7px;
+  background: #ebf4ff;
+  color: #2c5282;
+  border: 1px solid #bee3f8;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-edit:hover {
+  background: #bee3f8;
+}
+
+.btn-delete {
+  flex: 1;
+  padding: 7px;
+  background: #fff5f5;
+  color: #c53030;
+  border: 1px solid #feb2b2;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-delete:hover {
+  background: #fed7d7;
+}
+
+/* セカンダリボタン（キャンセル用） */
+.btn-secondary {
+  flex: 1;
+  padding: 12px;
+  background: #f7fafc;
+  color: #4a5568;
+  border: 1.5px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-secondary:hover {
+  background: #edf2f7;
+}
+
+/* フォームアクション（キャンセル・保存ボタン並び） */
+.form-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.form-actions .btn-primary {
+  flex: 1;
+}
+
+/* セレクトボックス */
+.form-select {
+  padding: 10px 14px;
+  border: 1.5px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: white;
+  transition: border-color 0.2s;
+  outline: none;
+  cursor: pointer;
+}
+
+.form-select:focus {
+  border-color: #2c5282;
+}
+
+/* ===== モーダル ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 24px;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.modal-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2c5282;
+  margin-bottom: 24px;
+}
+
+/* ===== 空状態・ステータスメッセージ ===== */
+.empty-state {
+  text-align: center;
+  padding: 64px 24px;
+  color: #718096;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-message {
+  text-align: center;
+  padding: 48px;
+  color: #718096;
+}
+
 /* ===== 物件カード ===== */
 .property-card {
   background: white;
